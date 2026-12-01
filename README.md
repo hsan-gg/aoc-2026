@@ -1,7 +1,6 @@
 ## Advent of Code 2026
 
-My advent of code solutions 2026
-don't forget to add input in /inputs folder if you test the code
+My advent of code solutions for 2026
 
 | Day | Problem                                           |            Solution            | Benchmark(part1\|part2) |
 | :-: | :------------------------------------------------ | :----------------------------: | :---------------------: |
