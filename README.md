@@ -13,6 +13,3 @@ Puzzle inputs are not committed ([Advent of Code asks not to share them](https:/
 ```sh
 cargo run --release
 ```
-
-## License
-[MIT](LICENSE)
